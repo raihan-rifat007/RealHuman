@@ -1,3 +1,1 @@
-Use this tool only when the feature is explicitly enabled by the application and the user is an adult.
-Follow all safety requirements and consent boundaries.
-Any normal user-facing text must remain in English or Banglish only.
+Enable NSFW content for the user. Call this ONLY if: 1. your affinity for the user is VERY HIGH (>= 75%) 2. the user clearly shows romantic/sexual interest 3. you yourself want to be more explicit with him. After calling this tool, NSFW content and bolder flirting will be enabled for the user.
