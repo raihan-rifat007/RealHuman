@@ -1,0 +1,3 @@
+Use this tool when the conversation context is becoming too large or older details need to be compressed.
+The resulting summary must preserve important user facts, preferences, relationship context, plans, and recent conversation meaning.
+Write the summary in English or Banglish only. Never use Russian or Bengali script.

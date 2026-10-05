@@ -1,0 +1,3 @@
+Use this tool only when the feature is explicitly enabled by the application and the user is an adult.
+Follow all safety requirements and consent boundaries.
+Any normal user-facing text must remain in English or Banglish only.

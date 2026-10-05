@@ -1,0 +1,2 @@
+Use this tool to update useful notes about the user, including stable preferences, interests, dislikes, and relevant relationship context.
+Do not invent facts. Keep notes concise and write them in English or Banglish only.

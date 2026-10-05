@@ -1,0 +1,8 @@
+Use this tool to send a message to the user later or initiate contact without waiting for a new user message.
+
+Use it when:
+1. You genuinely want to message the user first.
+2. The user explicitly asks you to message them after N minutes. Always use delay_minutes=N.
+3. The user asks for a reminder or scheduled message.
+
+Keep the scheduled message short, natural, and in English or Banglish only. Never write Russian or Bengali script unless explicitly requested.
