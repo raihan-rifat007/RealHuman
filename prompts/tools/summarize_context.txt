@@ -1,3 +1,1 @@
-Use this tool when the conversation context is becoming too large or older details need to be compressed.
-The resulting summary must preserve important user facts, preferences, relationship context, plans, and recent conversation meaning.
-Write the summary in English or Banglish only. Never use Russian or Bengali script.
+Compress the conversation history when the context window exceeds the limit. Call this function if you sense that earlier messages are starting to be forgotten; once called, the old messages will be replaced by a brief summary.
