@@ -1,3 +1,1 @@
-Use this tool when deciding whether to message the user first now, schedule a message for later, or wait.
-Choose naturally based on recent conversation context, timing, user preferences, and whether a proactive message would be useful.
-Any user-facing message must be in English or Banglish only.
+Decide whether to message the user now, schedule it for later, or wait. Call this when you're considering whether you want to message the user yourself.
