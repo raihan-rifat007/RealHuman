@@ -66,17 +66,22 @@ async def get_history(session: AsyncSession, user_id: int, limit_tokens: int) ->
         .order_by(Message.created_at.desc())
         .limit(500)
     )
-    all_messages: list[Message] = list(result.scalars().all())
-    all_messages.reverse()
+    newest_first: list[Message] = list(result.scalars().all())
 
+    # Walk newest-first so the token budget is spent on the most recent
+    # messages. The old oldest-first loop with `break` filled the budget
+    # with the oldest messages and dropped the recent conversation entirely.
+    # Oversized messages are skipped instead of discarding everything after
+    # them.
     selected: list[Message] = []
     total_tokens = 0
-    for msg in all_messages:
+    for msg in newest_first:
         if total_tokens + msg.tokens > limit_tokens:
-            break
+            continue
         selected.append(msg)
         total_tokens += msg.tokens
 
+    selected.reverse()
     return _materialize(session, selected)
 
 
